@@ -1,0 +1,4 @@
+Maestro live E2E fixture
+
+This disposable change verifies a real Cursor ACP review from browser onboarding
+through the GitHub review effect.
